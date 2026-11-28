@@ -1,9 +1,9 @@
-# ZAKU Spice Store — Demo Website
+# ZAKU Spice Store — Website
 
-Static demo version of the ZAKU e-commerce site (no server needed).
+Static website connected to Supabase (database for products and orders).
 
-- Products, cart, checkout, order tracking and admin panel all run in the visitor's browser.
-- Orders and admin changes are saved only in that visitor's own browser (localStorage).
-  They are NOT sent to the shop owner. This version is for showing the design and flow.
+- Products, orders and admin login are stored in Supabase.
+- Customers track orders with Order ID + mobile number.
+- Admin panel: /#/admin — sign in with the admin email created in Supabase Authentication.
 
-Deploy: import this repository in Vercel → Framework Preset "Other" → no build command → Deploy.
+Deploy: upload these files to any static host (Vercel: Framework Preset "Other", no build command).
