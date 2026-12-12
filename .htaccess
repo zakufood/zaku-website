@@ -1,0 +1,18 @@
+# ZAKU — clean URLs (zakufood.com/products) for the single-page website
+Options -MultiViews
+DirectoryIndex index.html
+RewriteEngine On
+RewriteBase /
+
+# Real files and folders (images, css, js) are served as they are
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Every other address (/products, /offers, /admin ...) opens the website
+RewriteRule ^ index.html [L]
+
+# Never serve hidden/config files
+<FilesMatch "^\.(env|git|htpasswd)">
+  Require all denied
+</FilesMatch>
