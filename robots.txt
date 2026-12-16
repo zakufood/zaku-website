@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /checkout
+Disallow: /order-success/
+Disallow: /track-order
+
+Sitemap: https://zakufood.com/sitemap.xml
